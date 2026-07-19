@@ -1,6 +1,12 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
+import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
+
+
+import { ToastContainer } from "react-toastify";
+
+import "react-toastify/dist/ReactToastify.css";
 
 import Home from "./pages/Home";
 import Skills from "./pages/Skills";
@@ -13,7 +19,26 @@ function App() {
   return (
     <BrowserRouter>
 
+      
+    <div
+      className="
+      bg-white
+      dark:bg-slate-950
+      text-black
+      dark:text-white
+      transition-all duration-500"
+    >
+
       <Navbar />
+
+      <Hero />
+
+      <ToastContainer
+        position="bottom-right"
+        theme="colored"
+      />
+
+    </div>
 
       <div className="pt-24">
         <Routes>
